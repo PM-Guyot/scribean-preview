@@ -1,0 +1,58 @@
+{
+    "name": "scriban-html-preview",
+    "displayName": "Scriban HTML Preview",
+    "description": "Preview HTML Scriban templates without server-side data",
+    "version": "0.1.0",
+    "publisher": "local",
+    "engines": {
+        "vscode": "^1.85.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "main": "./extension.js",
+    "activationEvents": [
+        "onCommand:scribanPreview.open"
+    ],
+    "contributes": {
+        "commands": [
+            {
+                "command": "scribanPreview.open",
+                "title": "Scriban: Open HTML Preview"
+            }
+        ],
+        "menus": {
+            "editor/title": [
+                {
+                    "command": "scribanPreview.open",
+                    "when": "resourceExtname == .html || resourceExtname == .scriban || resourceExtname == .sbn",
+                    "group": "navigation"
+                }
+            ]
+        },
+        "configuration": {
+            "title": "Scriban HTML Preview",
+            "properties": {
+                "scribanPreview.defaultMode": {
+                    "type": "string",
+                    "enum": [
+                        "mock",
+                        "clean",
+                        "json"
+                    ],
+                    "default": "mock",
+                    "description": "Default preview mode."
+                },
+                "scribanPreview.defaultBranch": {
+                    "type": "string",
+                    "enum": [
+                        "first",
+                        "else"
+                    ],
+                    "default": "first",
+                    "description": "Branch used for conditions without data."
+                }
+            }
+        }
+    }
+}
