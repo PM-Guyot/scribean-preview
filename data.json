@@ -1,0 +1,16 @@
+{
+  "document": {
+    "title": "Rapport de démonstration",
+    "valid": true,
+    "items": [
+      {
+        "name": "Équipement",
+        "value": "E-100"
+      },
+      {
+        "name": "Statut",
+        "value": "OK"
+      }
+    ]
+  }
+}
