@@ -3,7 +3,7 @@
     "displayName": "Scriban HTML Preview",
     "description": "Preview HTML Scriban templates without server-side data",
     "version": "0.1.0",
-    "publisher": "local",
+    "publisher": "pmguyot",
     "engines": {
         "vscode": "^1.85.0"
     },
